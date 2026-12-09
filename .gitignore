@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+
+# Python virtual  environments
+libretanslate-venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env.*
+!.env.examplelibretranslate-venv/
+'n/libretranslate-venv/

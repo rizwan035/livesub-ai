@@ -1,0 +1,6 @@
+# Offline, free, unlimited translation (Meta NLLB-200). Install with:
+#   pip install -r requirements-nllb.txt
+# CPU-only PyTorch is smaller: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers>=4.40
+torch>=2.2
+sentencepiece>=0.2
